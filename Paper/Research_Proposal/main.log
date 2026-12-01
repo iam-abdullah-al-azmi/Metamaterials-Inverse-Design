@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.26)  1 DEC 2026 23:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.26)  2 DEC 2026 00:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -542,7 +542,9 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/cm-super/cm-super-t1.enc}]) (./Sections/related_work.tex) (./Sections/met
 hodology.tex)
-(./Sections/conclusion.tex) (./Sections/references.tex) [2] (./main.aux)
+(./Sections/conclusion.tex) (./Sections/references.tex
+No file main.bbl.
+) [2] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -552,17 +554,17 @@ Package rerunfilecheck Info: File `main.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  13406 strings out of 469438
- 207780 string characters out of 5468409
+ 207784 string characters out of 5468409
  657460 words of memory out of 5000000
- 41827 multiletter control sequences out of 15000+600000
- 636532 words of font info for 80 fonts, out of 8000000 for 9000
+ 41829 multiletter control sequences out of 15000+600000
+ 636473 words of font info for 79 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
  69i,5n,79p,1001b,467s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/
 fonts/type1/public/cm-super/sfrm1000.pfb></usr/share/texmf/fonts/type1/public/c
 m-super/sfrm1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1440.pfb
 ></usr/share/texmf/fonts/type1/public/cm-super/sfrm2074.pfb>
-Output written on main.pdf (2 pages, 74586 bytes).
+Output written on main.pdf (2 pages, 74466 bytes).
 PDF statistics:
  51 PDF objects out of 1000 (max. 8388607)
  36 compressed objects within 1 object stream
