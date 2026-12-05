@@ -89,4 +89,6 @@ I. **Codebase**: [https://github.com/iam-abdullah-al-azmi/PmM-Python-marimo-and-
 
 I. **Downloading Link**: [https://julialang.org/downloads/](https://julialang.org/downloads/)
 
-II. **Learning Resources**: [https://benlauwens.github.io/ThinkJulia.jl/latest/book.html](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)
+II. **YouTube Video**: [https://www.youtube.com/watch?v=-txkOkk4nJc](https://www.youtube.com/watch?v=-txkOkk4nJc)
+
+III. **Learning Resources**: [https://benlauwens.github.io/ThinkJulia.jl/latest/book.html](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)
